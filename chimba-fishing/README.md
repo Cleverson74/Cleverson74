@@ -12,6 +12,8 @@ qualquer lugar (navegador, celular, ou clonando o repositório na sua máquina).
   concluir — o GitHub renderiza isso como caixinha clicável.
 - Sempre que fizer commit, escreva uma mensagem curta do que mudou (ex.: `chimba-fishing: marca
   tarefas da semana 1 como feitas`).
+- **Configurando o notebook pela primeira vez ou precisa relembrar os comandos do Git?** Veja o
+  passo a passo completo em [`COMO-USAR.md`](./COMO-USAR.md).
 
 ## Estrutura de pastas
 
